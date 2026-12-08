@@ -2,15 +2,15 @@
 
 A Flutter application that combines personal note management with the latest news updates. Users can manage their daily notes, attach images, and stay informed through a simple and user-friendly interface.
 
-## 📱 Features
+##  Features
 
-### 🔐 Authentication
+###  Authentication
 - Sign up and login with Firebase Authentication.
 - Google Sign-In.
 - Forgot password functionality.
 - User profile management.
 
-### 📝 Notes Management
+###  Notes Management
 - Create new notes.
 - Edit and delete notes.
 - Attach images to notes.
@@ -18,17 +18,17 @@ A Flutter application that combines personal note management with the latest new
 - Search through notes.
 - Store notes securely using Cloud Firestore.
 
-### 📰 News
+###  News
 - Browse the latest news.
 - Fetch news data using API integration.
 - Display news articles in an organized interface.
 
-### 🎨 User Experience
+###  User Experience
 - Clean and simple UI.
 - Reusable Flutter widgets.
 - Organized feature-based project structure.
 
-## 🛠️ Tech Stack
+##  Tech Stack
 
 | Technology | Usage |
 |---|---|
@@ -42,7 +42,7 @@ A Flutter application that combines personal note management with the latest new
 | Image Picker | Image selection |
 | Flutter Bloc / Cubit | State management |
 
-## 📂 Project Structure
+##  Project Structure
 
 ```text
 lib/
@@ -65,7 +65,7 @@ lib/
 └── main.dart
 ```
 
-## ⚙️ Installation & Setup
+##  Installation & Setup
 
 1. Clone the repository:
 
@@ -99,15 +99,9 @@ flutter pub get
 flutter run
 ```
 
-## 👨‍💻 Developer
-
-**Ibrahim Gamal Ibrahim**
-
 Flutter Developer
 
 - GitHub: [IbrahimJamal1](https://github.com/IbrahimJamal1)
 - LinkedIn: [Ibrahim Gamal](https://www.linkedin.com/in/ibrahimgamal-/)
 
----
 
-⭐ If you find this project useful, feel free to star the repository!

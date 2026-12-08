@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # note_newsapp
 
 A new Flutter project.
@@ -15,3 +16,7 @@ A few resources to get you started if this is your first Flutter project:
 For help getting started with Flutter development, view the
 [online documentation](https://docs.flutter.dev/), which offers tutorials,
 samples, guidance on mobile development, and a full API reference.
+=======
+# Note-News-App
+A Flutter-based Notes and News application that allows users to create, delete, and organize personal notes, attach images, and stay updated with the latest news.
+>>>>>>> 2957d08b3d1b3d002458ec80ac152a54c981ae8d

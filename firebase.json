@@ -1,0 +1,1 @@
+{"flutter":{"platforms":{"android":{"default":{"projectId":"noteandnewsapp","appId":"1:720775359739:android:740ca93175516b35c8d45e","fileOutput":"android/app/google-services.json"}},"dart":{"lib/firebase_options.dart":{"projectId":"noteandnewsapp","configurations":{"android":"1:720775359739:android:740ca93175516b35c8d45e","ios":"1:720775359739:ios:4613b0ec2def78a6c8d45e"}}}}}}

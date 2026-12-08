@@ -1,0 +1,54 @@
+{
+  "project_info": {
+    "project_number": "720775359739",
+    "project_id": "noteandnewsapp",
+    "storage_bucket": "noteandnewsapp.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:720775359739:android:740ca93175516b35c8d45e",
+        "android_client_info": {
+          "package_name": "com.example.note_newsapp"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "720775359739-ujkmkjpm3qqm0gagkidavjhta87pf46h.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.note_newsapp",
+            "certificate_hash": "6881cce788ceafe6d27c1d4380e4e92cbcce6969"
+          }
+        },
+        {
+          "client_id": "720775359739-e497ivjn3jn11d29i0hvqju34p7i8c2p.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCDweZe_s9FG1XFQimTT9MGfjx4JuvPUcw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "720775359739-e497ivjn3jn11d29i0hvqju34p7i8c2p.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "720775359739-akjtrn94iq12qnr8qeech9g1n8t4fo4j.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.noteNewsapp"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

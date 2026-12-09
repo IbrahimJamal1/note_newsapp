@@ -4,7 +4,7 @@ A Flutter application that combines personal note management with the latest new
 
 
 
- <img src="images/app_screens.png" width="750">
+ <img src="images/app_screens.png" width="1000">
 ##  Features
 
 ###  Authentication

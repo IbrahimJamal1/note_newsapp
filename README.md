@@ -1,7 +1,10 @@
 # 📝 Note & News App
 
 A Flutter application that combines personal note management with the latest news updates. Users can manage their daily notes, attach images, and stay informed through a simple and user-friendly interface.
- <img src="images/app_screens.png" width="250">
+
+
+
+ <img src="images/app_screens.png" width="750">
 ##  Features
 
 ###  Authentication
